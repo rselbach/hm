@@ -1,0 +1,21 @@
+# main.hm - Main homie configuration
+import variables
+import zsh
+import git
+
+# Zsh configuration output
+output "~/.zshrc" {
+    generate
+    executable = false
+}
+
+output "~/.config/zsh/.zshenv" {
+    generate
+    executable = false
+}
+
+# Git configuration
+output "~/.gitconfig" {
+    generate
+    executable = false
+}

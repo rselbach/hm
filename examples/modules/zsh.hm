@@ -1,0 +1,31 @@
+# zsh.hm - Zsh configuration
+import variables
+import platform
+
+# Platform-specific shell path
+if platform.name == "darwin" {
+    zsh_path = "/opt/homebrew/bin/zsh"
+    config_dir = "~/Library/Application Support"
+} else if platform.name == "linux" {
+    zsh_path = "/usr/bin/zsh"
+    config_dir = "~/.config"
+} else {
+    zsh_path = "/bin/zsh"
+    config_dir = "~/.config"
+}
+
+# Base plugins
+plugins = ["zsh-autosuggestions", "zsh-syntax-highlighting"]
+
+# Host-specific overrides
+@host "roberto-box" {
+    plugins = plugins ++ ["roberto-custom-plugin"]
+}
+
+@host "workstation" {
+    plugins = plugins ++ ["work-tools"]
+}
+
+# Prompt with variable interpolation
+prompt = "{{variables.user}}@{{variables.hostname}}% "
+theme = variables.theme

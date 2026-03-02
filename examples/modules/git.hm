@@ -1,0 +1,12 @@
+# git.hm - Git configuration
+import variables
+
+git_user = variables.user
+git_email = variables.email
+default_branch = "main"
+aliases = {
+    co = "checkout",
+    br = "branch",
+    ci = "commit",
+    st = "status",
+}

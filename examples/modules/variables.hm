@@ -1,0 +1,6 @@
+# variables.hm - Global configuration variables
+user = "roberto"
+email = "roberto@example.com"
+theme = "gruvbox"
+editor = "nvim"
+optional_plugins = ["zsh-autosuggestions"]

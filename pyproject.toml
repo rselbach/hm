@@ -1,0 +1,17 @@
+[project]
+name = "homie"
+version = "0.1.0"
+description = "Dotfiles manager with custom config language"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+homie = "homie.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
